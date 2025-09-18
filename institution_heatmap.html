@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_758c77f026d5a53c3a846922d1256709 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_758c77f026d5a53c3a846922d1256709" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_758c77f026d5a53c3a846922d1256709 = L.map(
+                "map_758c77f026d5a53c3a846922d1256709",
+                {
+                    center: [20.0, 0.0],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 2,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_55f36e38168963558621fabf865bd170 = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "Data by \u0026copy; \u003ca href=\"http://openstreetmap.org\"\u003eOpenStreetMap\u003c/a\u003e, under \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eODbL\u003c/a\u003e.", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_758c77f026d5a53c3a846922d1256709);
+        
+    
+            var circle_marker_87add756f1d6f464c1e15c1de8a434ac = L.circleMarker(
+                [49.2606, -123.246],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 50.861498055439924, "stroke": true, "weight": 3}
+            ).addTo(map_758c77f026d5a53c3a846922d1256709);
+        
+    
+        var popup_9c8b9a37614e0be3ae6ba6f20847a194 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_9b0de22981744f123689dbc448742d86 = $(`<div id="html_9b0de22981744f123689dbc448742d86" style="width: 100.0%; height: 100.0%;">University of British Columbia: 61</div>`)[0];
+            popup_9c8b9a37614e0be3ae6ba6f20847a194.setContent(html_9b0de22981744f123689dbc448742d86);
+        
+
+        circle_marker_87add756f1d6f464c1e15c1de8a434ac.bindPopup(popup_9c8b9a37614e0be3ae6ba6f20847a194)
+        ;
+
+        
+    
+    
+            var circle_marker_e5abe3ba1faff03f4ce0e713701e1a49 = L.circleMarker(
+                [49.2827, -123.1207],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 19.874507866387546, "stroke": true, "weight": 3}
+            ).addTo(map_758c77f026d5a53c3a846922d1256709);
+        
+    
+        var popup_7d71a8b876c74638f8d066f436e13827 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_8350881b024579db9dea4c086ddb08e2 = $(`<div id="html_8350881b024579db9dea4c086ddb08e2" style="width: 100.0%; height: 100.0%;">Vancouver Coastal Health: 7</div>`)[0];
+            popup_7d71a8b876c74638f8d066f436e13827.setContent(html_8350881b024579db9dea4c086ddb08e2);
+        
+
+        circle_marker_e5abe3ba1faff03f4ce0e713701e1a49.bindPopup(popup_7d71a8b876c74638f8d066f436e13827)
+        ;
+
+        
+    
+    
+            var circle_marker_d7c752e57cbb72326340903db07980b5 = L.circleMarker(
+                [51.078, -114.132],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 18.696938456699066, "stroke": true, "weight": 3}
+            ).addTo(map_758c77f026d5a53c3a846922d1256709);
+        
+    
+        var popup_ca281cb5f90e711b8d10381041688f5d = L.popup({"maxWidth": "100%"});
+
+        
+            var html_912ce26f340c9e69d436d51c3aec1f5a = $(`<div id="html_912ce26f340c9e69d436d51c3aec1f5a" style="width: 100.0%; height: 100.0%;">University of Calgary: 6</div>`)[0];
+            popup_ca281cb5f90e711b8d10381041688f5d.setContent(html_912ce26f340c9e69d436d51c3aec1f5a);
+        
+
+        circle_marker_d7c752e57cbb72326340903db07980b5.bindPopup(popup_ca281cb5f90e711b8d10381041688f5d)
+        ;
+
+        
+    
+    
+            var circle_marker_bd9ed30501f7498dae79bc358c00cfda = L.circleMarker(
+                [45.4236, -75.697],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 17.41640786499874, "stroke": true, "weight": 3}
+            ).addTo(map_758c77f026d5a53c3a846922d1256709);
+        
+    
+        var popup_bd0a117af58fd6da2d283d35f3cac844 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_ed052f9234a7bd813f8530eaa6d825b2 = $(`<div id="html_ed052f9234a7bd813f8530eaa6d825b2" style="width: 100.0%; height: 100.0%;">University of Ottawa: 5</div>`)[0];
+            popup_bd0a117af58fd6da2d283d35f3cac844.setContent(html_ed052f9234a7bd813f8530eaa6d825b2);
+        
+
+        circle_marker_bd9ed30501f7498dae79bc358c00cfda.bindPopup(popup_bd0a117af58fd6da2d283d35f3cac844)
+        ;
+
+        
+    
+    
+            var circle_marker_5f64aff07b13f63451b386d1b5823d3f = L.circleMarker(
+                [40.444, -79.96],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 16.0, "stroke": true, "weight": 3}
+            ).addTo(map_758c77f026d5a53c3a846922d1256709);
+        
+    
+        var popup_ab462875e26c1af2498d014ce7945456 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_e80cf01ae6b685534b63a5dfe21ef767 = $(`<div id="html_e80cf01ae6b685534b63a5dfe21ef767" style="width: 100.0%; height: 100.0%;">University of Pittsburgh: 4</div>`)[0];
+            popup_ab462875e26c1af2498d014ce7945456.setContent(html_e80cf01ae6b685534b63a5dfe21ef767);
+        
+
+        circle_marker_5f64aff07b13f63451b386d1b5823d3f.bindPopup(popup_ab462875e26c1af2498d014ce7945456)
+        ;
+
+        
+    
+    
+            var circle_marker_ed230ded5251a19434528ecfcfeb6d05 = L.circleMarker(
+                [43.2609, -79.9192],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 16.0, "stroke": true, "weight": 3}
+            ).addTo(map_758c77f026d5a53c3a846922d1256709);
+        
+    
+        var popup_c964981711fafcfc75465f270f7f497f = L.popup({"maxWidth": "100%"});
+
+        
+            var html_a9088d1800d468e174d109197827e7fe = $(`<div id="html_a9088d1800d468e174d109197827e7fe" style="width: 100.0%; height: 100.0%;">McMaster University: 4</div>`)[0];
+            popup_c964981711fafcfc75465f270f7f497f.setContent(html_a9088d1800d468e174d109197827e7fe);
+        
+
+        circle_marker_ed230ded5251a19434528ecfcfeb6d05.bindPopup(popup_c964981711fafcfc75465f270f7f497f)
+        ;
+
+        
+    
+    
+            var circle_marker_e21a193cab06d5802b960de18027905e = L.circleMarker(
+                [49.278, -122.919],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 14.392304845413264, "stroke": true, "weight": 3}
+            ).addTo(map_758c77f026d5a53c3a846922d1256709);
+        
+    
+        var popup_6a83fe9b8c4d1984ec2fcd6120cef50c = L.popup({"maxWidth": "100%"});
+
+        
+            var html_360316a21089b19bad44f2db19b5ab07 = $(`<div id="html_360316a21089b19bad44f2db19b5ab07" style="width: 100.0%; height: 100.0%;">Simon Fraser University: 3</div>`)[0];
+            popup_6a83fe9b8c4d1984ec2fcd6120cef50c.setContent(html_360316a21089b19bad44f2db19b5ab07);
+        
+
+        circle_marker_e21a193cab06d5802b960de18027905e.bindPopup(popup_6a83fe9b8c4d1984ec2fcd6120cef50c)
+        ;
+
+        
+    
+    
+            var circle_marker_e8b0e6773fa6b1258a4e9e34321c29ec = L.circleMarker(
+                [43.662, -79.395],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 14.392304845413264, "stroke": true, "weight": 3}
+            ).addTo(map_758c77f026d5a53c3a846922d1256709);
+        
+    
+        var popup_1460e04d8e0d777e99192dc08676f3eb = L.popup({"maxWidth": "100%"});
+
+        
+            var html_aaf7f851e3e344247505f5a0cdcc0676 = $(`<div id="html_aaf7f851e3e344247505f5a0cdcc0676" style="width: 100.0%; height: 100.0%;">University of Toronto: 3</div>`)[0];
+            popup_1460e04d8e0d777e99192dc08676f3eb.setContent(html_aaf7f851e3e344247505f5a0cdcc0676);
+        
+
+        circle_marker_e8b0e6773fa6b1258a4e9e34321c29ec.bindPopup(popup_1460e04d8e0d777e99192dc08676f3eb)
+        ;
+
+        
+    
+    
+            var circle_marker_a7453bd1938be87e3f2acb3b4616d6d7 = L.circleMarker(
+                [53.523, -113.526],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 14.392304845413264, "stroke": true, "weight": 3}
+            ).addTo(map_758c77f026d5a53c3a846922d1256709);
+        
+    
+        var popup_09f1c9bf74e8f5b1dea16f237fb248f7 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_f613cd644b0f016ddb8fc3697d7069bb = $(`<div id="html_f613cd644b0f016ddb8fc3697d7069bb" style="width: 100.0%; height: 100.0%;">University of Alberta: 3</div>`)[0];
+            popup_09f1c9bf74e8f5b1dea16f237fb248f7.setContent(html_f613cd644b0f016ddb8fc3697d7069bb);
+        
+
+        circle_marker_a7453bd1938be87e3f2acb3b4616d6d7.bindPopup(popup_09f1c9bf74e8f5b1dea16f237fb248f7)
+        ;
+
+        
+    
+    
+            var circle_marker_ffc93b4e976b824d0606d7ea3a62879d = L.circleMarker(
+                [43.658, -79.388],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 12.485281374238571, "stroke": true, "weight": 3}
+            ).addTo(map_758c77f026d5a53c3a846922d1256709);
+        
+    
+        var popup_bfa848d266a1bee93c2302170376dfd5 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_5f0609f758b7ef371ba84079780c96b6 = $(`<div id="html_5f0609f758b7ef371ba84079780c96b6" style="width: 100.0%; height: 100.0%;">SickKids: 2</div>`)[0];
+            popup_bfa848d266a1bee93c2302170376dfd5.setContent(html_5f0609f758b7ef371ba84079780c96b6);
+        
+
+        circle_marker_ffc93b4e976b824d0606d7ea3a62879d.bindPopup(popup_bfa848d266a1bee93c2302170376dfd5)
+        ;
+
+        
+    
+    
+            var circle_marker_54a5dc3e9f57de13cd4022732efe90ff = L.circleMarker(
+                [45.401, -75.651],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 12.485281374238571, "stroke": true, "weight": 3}
+            ).addTo(map_758c77f026d5a53c3a846922d1256709);
+        
+    
+        var popup_16c4e554aea81d7253ad1f92658f538b = L.popup({"maxWidth": "100%"});
+
+        
+            var html_3a31556f295e486bdba6bfefc167ce09 = $(`<div id="html_3a31556f295e486bdba6bfefc167ce09" style="width: 100.0%; height: 100.0%;">Children's Hospital of Eastern Ontario: 2</div>`)[0];
+            popup_16c4e554aea81d7253ad1f92658f538b.setContent(html_3a31556f295e486bdba6bfefc167ce09);
+        
+
+        circle_marker_54a5dc3e9f57de13cd4022732efe90ff.bindPopup(popup_16c4e554aea81d7253ad1f92658f538b)
+        ;
+
+        
+    
+    
+            var circle_marker_6aaa940ac618d6f442d2acb4ca7259da = L.circleMarker(
+                [49.939, -119.378],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 12.485281374238571, "stroke": true, "weight": 3}
+            ).addTo(map_758c77f026d5a53c3a846922d1256709);
+        
+    
+        var popup_2761db923bc4c719e0d989e7f400c0f7 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_75cb166b8f9375b73f61836ca792b088 = $(`<div id="html_75cb166b8f9375b73f61836ca792b088" style="width: 100.0%; height: 100.0%;">University of British Columbia Okanagan: 2</div>`)[0];
+            popup_2761db923bc4c719e0d989e7f400c0f7.setContent(html_75cb166b8f9375b73f61836ca792b088);
+        
+
+        circle_marker_6aaa940ac618d6f442d2acb4ca7259da.bindPopup(popup_2761db923bc4c719e0d989e7f400c0f7)
+        ;
+
+        
+    
+    
+            var circle_marker_b1127b13ccda0484a9967096bdce4af5 = L.circleMarker(
+                [45.573, -73.568],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 12.485281374238571, "stroke": true, "weight": 3}
+            ).addTo(map_758c77f026d5a53c3a846922d1256709);
+        
+    
+        var popup_2c8d4bbfb1bcee15964b9c145a88472b = L.popup({"maxWidth": "100%"});
+
+        
+            var html_c73bd7b95786cb3819b500b3d0b84c84 = $(`<div id="html_c73bd7b95786cb3819b500b3d0b84c84" style="width: 100.0%; height: 100.0%;">Montreal Heart Institute: 2</div>`)[0];
+            popup_2c8d4bbfb1bcee15964b9c145a88472b.setContent(html_c73bd7b95786cb3819b500b3d0b84c84);
+        
+
+        circle_marker_b1127b13ccda0484a9967096bdce4af5.bindPopup(popup_2c8d4bbfb1bcee15964b9c145a88472b)
+        ;
+
+        
+    
+    
+            var circle_marker_bb4662b3bf143197e98e4d4c87885fd7 = L.circleMarker(
+                [42.999, -78.787],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 12.485281374238571, "stroke": true, "weight": 3}
+            ).addTo(map_758c77f026d5a53c3a846922d1256709);
+        
+    
+        var popup_f85504a8b3cbcd4763f47849e826bcfa = L.popup({"maxWidth": "100%"});
+
+        
+            var html_837fe9855363e8bcd348b650019b5e24 = $(`<div id="html_837fe9855363e8bcd348b650019b5e24" style="width: 100.0%; height: 100.0%;">University at Buffalo: 2</div>`)[0];
+            popup_f85504a8b3cbcd4763f47849e826bcfa.setContent(html_837fe9855363e8bcd348b650019b5e24);
+        
+
+        circle_marker_bb4662b3bf143197e98e4d4c87885fd7.bindPopup(popup_f85504a8b3cbcd4763f47849e826bcfa)
+        ;
+
+        
+    
+    
+            var circle_marker_559a6f4869af9a3b25d2733f076cefc4 = L.circleMarker(
+                [43.653, -79.383],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 12.485281374238571, "stroke": true, "weight": 3}
+            ).addTo(map_758c77f026d5a53c3a846922d1256709);
+        
+    
+        var popup_5a338ee29cac21e84a0f4a87bea51f0a = L.popup({"maxWidth": "100%"});
+
+        
+            var html_2cc85c1d68da39b60da9ceb76352624e = $(`<div id="html_2cc85c1d68da39b60da9ceb76352624e" style="width: 100.0%; height: 100.0%;">Parachute: 2</div>`)[0];
+            popup_5a338ee29cac21e84a0f4a87bea51f0a.setContent(html_2cc85c1d68da39b60da9ceb76352624e);
+        
+
+        circle_marker_559a6f4869af9a3b25d2733f076cefc4.bindPopup(popup_5a338ee29cac21e84a0f4a87bea51f0a)
+        ;
+
+        
+    
+    
+            var circle_marker_7655f674b520ef8415159164c841fd9a = L.circleMarker(
+                [33.753, -84.416],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 12.485281374238571, "stroke": true, "weight": 3}
+            ).addTo(map_758c77f026d5a53c3a846922d1256709);
+        
+    
+        var popup_daff8f7a3c4509f4134acb2d2f12ccf4 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_effc7b608ace0256d7a4658def1f9728 = $(`<div id="html_effc7b608ace0256d7a4658def1f9728" style="width: 100.0%; height: 100.0%;">Morehouse School of Medicine: 2</div>`)[0];
+            popup_daff8f7a3c4509f4134acb2d2f12ccf4.setContent(html_effc7b608ace0256d7a4658def1f9728);
+        
+
+        circle_marker_7655f674b520ef8415159164c841fd9a.bindPopup(popup_daff8f7a3c4509f4134acb2d2f12ccf4)
+        ;
+
+        
+    
+    
+            var circle_marker_1d748a9e2e5d0d9b2d40851755c47cf8 = L.circleMarker(
+                [46.778, -71.274],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 12.485281374238571, "stroke": true, "weight": 3}
+            ).addTo(map_758c77f026d5a53c3a846922d1256709);
+        
+    
+        var popup_6b9397ec970d8067cadc15b6985867f4 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_6eb9724f48aafad1b46e07d67f57f911 = $(`<div id="html_6eb9724f48aafad1b46e07d67f57f911" style="width: 100.0%; height: 100.0%;">Université Laval: 2</div>`)[0];
+            popup_6b9397ec970d8067cadc15b6985867f4.setContent(html_6eb9724f48aafad1b46e07d67f57f911);
+        
+
+        circle_marker_1d748a9e2e5d0d9b2d40851755c47cf8.bindPopup(popup_6b9397ec970d8067cadc15b6985867f4)
+        ;
+
+        
+    
+    
+            var circle_marker_57b0e6bf0031903e39ace838fbc0c7d2 = L.circleMarker(
+                [45.447, -75.63],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 10.0, "stroke": true, "weight": 3}
+            ).addTo(map_758c77f026d5a53c3a846922d1256709);
+        
+    
+        var popup_d005636fc3db0f31c59c7a8b189f899d = L.popup({"maxWidth": "100%"});
+
+        
+            var html_b3881c6b4ab4d2cdf4f30fd44632ef42 = $(`<div id="html_b3881c6b4ab4d2cdf4f30fd44632ef42" style="width: 100.0%; height: 100.0%;">Institut du Savoir Montfort: 1</div>`)[0];
+            popup_d005636fc3db0f31c59c7a8b189f899d.setContent(html_b3881c6b4ab4d2cdf4f30fd44632ef42);
+        
+
+        circle_marker_57b0e6bf0031903e39ace838fbc0c7d2.bindPopup(popup_d005636fc3db0f31c59c7a8b189f899d)
+        ;
+
+        
+    
+    
+            var circle_marker_c4cf70ac63cbb58bc262a1e0689a199f = L.circleMarker(
+                [42.4075, -71.119],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 10.0, "stroke": true, "weight": 3}
+            ).addTo(map_758c77f026d5a53c3a846922d1256709);
+        
+    
+        var popup_dd29c966a5a3dcd21ffa4d9b15119899 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_a11e01be74d80a9dab5d2f709fd61928 = $(`<div id="html_a11e01be74d80a9dab5d2f709fd61928" style="width: 100.0%; height: 100.0%;">Tufts University: 1</div>`)[0];
+            popup_dd29c966a5a3dcd21ffa4d9b15119899.setContent(html_a11e01be74d80a9dab5d2f709fd61928);
+        
+
+        circle_marker_c4cf70ac63cbb58bc262a1e0689a199f.bindPopup(popup_dd29c966a5a3dcd21ffa4d9b15119899)
+        ;
+
+        
+    
+    
+            var circle_marker_81d3528fed83e15b4cf71ae843aec6c0 = L.circleMarker(
+                [49.1639, -123.9697],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 10.0, "stroke": true, "weight": 3}
+            ).addTo(map_758c77f026d5a53c3a846922d1256709);
+        
+    
+        var popup_a6df1e749b54dff6a5ed8de2d473e98a = L.popup({"maxWidth": "100%"});
+
+        
+            var html_8b3580a1859c9663dd0273b17050708b = $(`<div id="html_8b3580a1859c9663dd0273b17050708b" style="width: 100.0%; height: 100.0%;">Vancouver Island University: 1</div>`)[0];
+            popup_a6df1e749b54dff6a5ed8de2d473e98a.setContent(html_8b3580a1859c9663dd0273b17050708b);
+        
+
+        circle_marker_81d3528fed83e15b4cf71ae843aec6c0.bindPopup(popup_a6df1e749b54dff6a5ed8de2d473e98a)
+        ;
+
+        
+    
+    
+            var circle_marker_dc5ae6e02e61e4290b71110891c56306 = L.circleMarker(
+                [40.271, -76.674],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 10.0, "stroke": true, "weight": 3}
+            ).addTo(map_758c77f026d5a53c3a846922d1256709);
+        
+    
+        var popup_0c4a080a75ce2d4e689ee6edeca140ce = L.popup({"maxWidth": "100%"});
+
+        
+            var html_e9d367f3eb31589cd03f849950f4c93e = $(`<div id="html_e9d367f3eb31589cd03f849950f4c93e" style="width: 100.0%; height: 100.0%;">Penn State Neuroscience Institute: 1</div>`)[0];
+            popup_0c4a080a75ce2d4e689ee6edeca140ce.setContent(html_e9d367f3eb31589cd03f849950f4c93e);
+        
+
+        circle_marker_dc5ae6e02e61e4290b71110891c56306.bindPopup(popup_0c4a080a75ce2d4e689ee6edeca140ce)
+        ;
+
+        
+    
+    
+            var circle_marker_fc68596d7014786ff23fe607f715ed18 = L.circleMarker(
+                [-37.91, 145.134],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 10.0, "stroke": true, "weight": 3}
+            ).addTo(map_758c77f026d5a53c3a846922d1256709);
+        
+    
+        var popup_e8fdfc026bd68a2383831ff08f4fd979 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_bf6ca92c2a66052e19b0f52cd04de6c9 = $(`<div id="html_bf6ca92c2a66052e19b0f52cd04de6c9" style="width: 100.0%; height: 100.0%;">Monash University: 1</div>`)[0];
+            popup_e8fdfc026bd68a2383831ff08f4fd979.setContent(html_bf6ca92c2a66052e19b0f52cd04de6c9);
+        
+
+        circle_marker_fc68596d7014786ff23fe607f715ed18.bindPopup(popup_e8fdfc026bd68a2383831ff08f4fd979)
+        ;
+
+        
+    
+    
+            var circle_marker_d0cecf6e4ea45aaaeefe4ebe1883b58e = L.circleMarker(
+                [38.193, 15.554],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 10.0, "stroke": true, "weight": 3}
+            ).addTo(map_758c77f026d5a53c3a846922d1256709);
+        
+    
+        var popup_4108dd94c682849c01641df8798150b7 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_5cb85239bc33f13d2182f07cdd5b6701 = $(`<div id="html_5cb85239bc33f13d2182f07cdd5b6701" style="width: 100.0%; height: 100.0%;">University of Messina: 1</div>`)[0];
+            popup_4108dd94c682849c01641df8798150b7.setContent(html_5cb85239bc33f13d2182f07cdd5b6701);
+        
+
+        circle_marker_d0cecf6e4ea45aaaeefe4ebe1883b58e.bindPopup(popup_4108dd94c682849c01641df8798150b7)
+        ;
+
+        
+    
+    
+            var circle_marker_a9550a749e096418aa417af9beda2b31 = L.circleMarker(
+                [44.379, -68.226],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 10.0, "stroke": true, "weight": 3}
+            ).addTo(map_758c77f026d5a53c3a846922d1256709);
+        
+    
+        var popup_357541b5336d0c240d1d2c62cad42af8 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_529dc89ffd6c892eb0ebfb25912d45cc = $(`<div id="html_529dc89ffd6c892eb0ebfb25912d45cc" style="width: 100.0%; height: 100.0%;">Jackson Laboratory: 1</div>`)[0];
+            popup_357541b5336d0c240d1d2c62cad42af8.setContent(html_529dc89ffd6c892eb0ebfb25912d45cc);
+        
+
+        circle_marker_a9550a749e096418aa417af9beda2b31.bindPopup(popup_357541b5336d0c240d1d2c62cad42af8)
+        ;
+
+        
+    
+    
+            var circle_marker_959559edb47aa3ad8c6b70963cf0d69c = L.circleMarker(
+                [49.05, -122.285],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 10.0, "stroke": true, "weight": 3}
+            ).addTo(map_758c77f026d5a53c3a846922d1256709);
+        
+    
+        var popup_2a88a8d5857f979c7247445e8fc834f1 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_5897d796aa0505f0c1eff17433d07662 = $(`<div id="html_5897d796aa0505f0c1eff17433d07662" style="width: 100.0%; height: 100.0%;">University of the Fraser Valley: 1</div>`)[0];
+            popup_2a88a8d5857f979c7247445e8fc834f1.setContent(html_5897d796aa0505f0c1eff17433d07662);
+        
+
+        circle_marker_959559edb47aa3ad8c6b70963cf0d69c.bindPopup(popup_2a88a8d5857f979c7247445e8fc834f1)
+        ;
+
+        
+    
+    
+            var circle_marker_9ec6757fce7e32dcf731d17a714fbc82 = L.circleMarker(
+                [39.744, -105.002],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 10.0, "stroke": true, "weight": 3}
+            ).addTo(map_758c77f026d5a53c3a846922d1256709);
+        
+    
+        var popup_e08811d74db455b6d6e9af17fd8440ca = L.popup({"maxWidth": "100%"});
+
+        
+            var html_83572289a7c54f36ce230e44a1775af7 = $(`<div id="html_83572289a7c54f36ce230e44a1775af7" style="width: 100.0%; height: 100.0%;">University of Colorado Denver: 1</div>`)[0];
+            popup_e08811d74db455b6d6e9af17fd8440ca.setContent(html_83572289a7c54f36ce230e44a1775af7);
+        
+
+        circle_marker_9ec6757fce7e32dcf731d17a714fbc82.bindPopup(popup_e08811d74db455b6d6e9af17fd8440ca)
+        ;
+
+        
+    
+    
+            var circle_marker_91f57ca7f6caeb1520b16e6336b46e3b = L.circleMarker(
+                [43.0096, -81.2737],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 10.0, "stroke": true, "weight": 3}
+            ).addTo(map_758c77f026d5a53c3a846922d1256709);
+        
+    
+        var popup_b24f0c32b2252498308fd7998b8589ba = L.popup({"maxWidth": "100%"});
+
+        
+            var html_26eb3e163a6b3950e9ab43ea621bb916 = $(`<div id="html_26eb3e163a6b3950e9ab43ea621bb916" style="width: 100.0%; height: 100.0%;">Western University: 1</div>`)[0];
+            popup_b24f0c32b2252498308fd7998b8589ba.setContent(html_26eb3e163a6b3950e9ab43ea621bb916);
+        
+
+        circle_marker_91f57ca7f6caeb1520b16e6336b46e3b.bindPopup(popup_b24f0c32b2252498308fd7998b8589ba)
+        ;
+
+        
+    
+    
+            var circle_marker_5676d3c9dbed342f2787ef3074843801 = L.circleMarker(
+                [37.763, -122.458],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 10.0, "stroke": true, "weight": 3}
+            ).addTo(map_758c77f026d5a53c3a846922d1256709);
+        
+    
+        var popup_6bbde368b0c19a0d7d2d965a821b4e34 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_a1f29fac4265b486dce067f20f2ce3cf = $(`<div id="html_a1f29fac4265b486dce067f20f2ce3cf" style="width: 100.0%; height: 100.0%;">University of California, San Francisco: 1</div>`)[0];
+            popup_6bbde368b0c19a0d7d2d965a821b4e34.setContent(html_a1f29fac4265b486dce067f20f2ce3cf);
+        
+
+        circle_marker_5676d3c9dbed342f2787ef3074843801.bindPopup(popup_6bbde368b0c19a0d7d2d965a821b4e34)
+        ;
+
+        
+    
+    
+            var circle_marker_887ba2d501eb1118044f2c16ad5c376b = L.circleMarker(
+                [42.337, -71.106],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 10.0, "stroke": true, "weight": 3}
+            ).addTo(map_758c77f026d5a53c3a846922d1256709);
+        
+    
+        var popup_77268629619f026d66e1da9f3ad839de = L.popup({"maxWidth": "100%"});
+
+        
+            var html_6d5035acab8e28c7ddc0720ff0ba1b73 = $(`<div id="html_6d5035acab8e28c7ddc0720ff0ba1b73" style="width: 100.0%; height: 100.0%;">Boston Children's Hospital: 1</div>`)[0];
+            popup_77268629619f026d66e1da9f3ad839de.setContent(html_6d5035acab8e28c7ddc0720ff0ba1b73);
+        
+
+        circle_marker_887ba2d501eb1118044f2c16ad5c376b.bindPopup(popup_77268629619f026d66e1da9f3ad839de)
+        ;
+
+        
+    
+    
+            var circle_marker_395d1a9f8ea8ebdcf8404ac14fbd6817 = L.circleMarker(
+                [32.046, 34.84],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 10.0, "stroke": true, "weight": 3}
+            ).addTo(map_758c77f026d5a53c3a846922d1256709);
+        
+    
+        var popup_4b71455a363b88bc1c18a53487681791 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_cb656e85c542a0df890e92fa68ba0352 = $(`<div id="html_cb656e85c542a0df890e92fa68ba0352" style="width: 100.0%; height: 100.0%;">Sheba Tel HaShomer Medical Center: 1</div>`)[0];
+            popup_4b71455a363b88bc1c18a53487681791.setContent(html_cb656e85c542a0df890e92fa68ba0352);
+        
+
+        circle_marker_395d1a9f8ea8ebdcf8404ac14fbd6817.bindPopup(popup_4b71455a363b88bc1c18a53487681791)
+        ;
+
+        
+    
+    
+            var circle_marker_cb4ceb3a439b822877fec89f6939db9a = L.circleMarker(
+                [39.949, -75.193],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 10.0, "stroke": true, "weight": 3}
+            ).addTo(map_758c77f026d5a53c3a846922d1256709);
+        
+    
+        var popup_0545f286dad82d582ba76078d6cb2039 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_98faab768dfa9f0f31774ecdee06e4c5 = $(`<div id="html_98faab768dfa9f0f31774ecdee06e4c5" style="width: 100.0%; height: 100.0%;">Penn Medicine: 1</div>`)[0];
+            popup_0545f286dad82d582ba76078d6cb2039.setContent(html_98faab768dfa9f0f31774ecdee06e4c5);
+        
+
+        circle_marker_cb4ceb3a439b822877fec89f6939db9a.bindPopup(popup_0545f286dad82d582ba76078d6cb2039)
+        ;
+
+        
+    
+    
+            var circle_marker_fdfea2e8ef2d60766d9c69ce36a7caa3 = L.circleMarker(
+                [43.733, -79.428],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 10.0, "stroke": true, "weight": 3}
+            ).addTo(map_758c77f026d5a53c3a846922d1256709);
+        
+    
+        var popup_6db13edc0bb233b6b7e2e2be92c7da7e = L.popup({"maxWidth": "100%"});
+
+        
+            var html_be6dd1c0b8fc07fc8c8b14a956e24833 = $(`<div id="html_be6dd1c0b8fc07fc8c8b14a956e24833" style="width: 100.0%; height: 100.0%;">Baycrest - Rotman Research Institute: 1</div>`)[0];
+            popup_6db13edc0bb233b6b7e2e2be92c7da7e.setContent(html_be6dd1c0b8fc07fc8c8b14a956e24833);
+        
+
+        circle_marker_fdfea2e8ef2d60766d9c69ce36a7caa3.bindPopup(popup_6db13edc0bb233b6b7e2e2be92c7da7e)
+        ;
+
+        
+    
+    
+            var circle_marker_118b39f720e26d246bb6d454d0a892f3 = L.circleMarker(
+                [45.505, -73.613],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 10.0, "stroke": true, "weight": 3}
+            ).addTo(map_758c77f026d5a53c3a846922d1256709);
+        
+    
+        var popup_1541af378c764ed2f977abee415ff713 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_82f2fb64204e580c1f53ef0cd0845fed = $(`<div id="html_82f2fb64204e580c1f53ef0cd0845fed" style="width: 100.0%; height: 100.0%;">University of Montreal: 1</div>`)[0];
+            popup_1541af378c764ed2f977abee415ff713.setContent(html_82f2fb64204e580c1f53ef0cd0845fed);
+        
+
+        circle_marker_118b39f720e26d246bb6d454d0a892f3.bindPopup(popup_1541af378c764ed2f977abee415ff713)
+        ;
+
+        
+    
+    
+            var circle_marker_d6efd17d31b7b2ce836e5eeb0e2e0edc = L.circleMarker(
+                [45.423, -75.688],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 10.0, "stroke": true, "weight": 3}
+            ).addTo(map_758c77f026d5a53c3a846922d1256709);
+        
+    
+        var popup_bd1df02ac71fbc144bc0e9bdc49b2d63 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_7097065e53983e0cdacf0a7dcd643419 = $(`<div id="html_7097065e53983e0cdacf0a7dcd643419" style="width: 100.0%; height: 100.0%;">Bruyère Research Institute: 1</div>`)[0];
+            popup_bd1df02ac71fbc144bc0e9bdc49b2d63.setContent(html_7097065e53983e0cdacf0a7dcd643419);
+        
+
+        circle_marker_d6efd17d31b7b2ce836e5eeb0e2e0edc.bindPopup(popup_bd1df02ac71fbc144bc0e9bdc49b2d63)
+        ;
+
+        
+    
+    
+            var circle_marker_952324401fcacd45b27a952d41b3413b = L.circleMarker(
+                [47.376, 8.548],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 10.0, "stroke": true, "weight": 3}
+            ).addTo(map_758c77f026d5a53c3a846922d1256709);
+        
+    
+        var popup_43e84191a20f5bd8ff5551438fc9ff3b = L.popup({"maxWidth": "100%"});
+
+        
+            var html_ddd5ccddbd714ca33dcb22c0f4248aed = $(`<div id="html_ddd5ccddbd714ca33dcb22c0f4248aed" style="width: 100.0%; height: 100.0%;">University Hospital Zurich: 1</div>`)[0];
+            popup_43e84191a20f5bd8ff5551438fc9ff3b.setContent(html_ddd5ccddbd714ca33dcb22c0f4248aed);
+        
+
+        circle_marker_952324401fcacd45b27a952d41b3413b.bindPopup(popup_43e84191a20f5bd8ff5551438fc9ff3b)
+        ;
+
+        
+    
+    
+            var circle_marker_b2363b08e2cec852726625a8ebc8f2c2 = L.circleMarker(
+                [39.0, -77.101],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 10.0, "stroke": true, "weight": 3}
+            ).addTo(map_758c77f026d5a53c3a846922d1256709);
+        
+    
+        var popup_fec51766ed5d5714095f9626df55ed28 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_1cf1b3b87f2419a21e8aa0fe61dda8ce = $(`<div id="html_1cf1b3b87f2419a21e8aa0fe61dda8ce" style="width: 100.0%; height: 100.0%;">National Institutes of Health: 1</div>`)[0];
+            popup_fec51766ed5d5714095f9626df55ed28.setContent(html_1cf1b3b87f2419a21e8aa0fe61dda8ce);
+        
+
+        circle_marker_b2363b08e2cec852726625a8ebc8f2c2.bindPopup(popup_fec51766ed5d5714095f9626df55ed28)
+        ;
+
+        
+    
+    
+            var circle_marker_c64f8ec17846db744a41794bdafaef74 = L.circleMarker(
+                [34.0689, -118.4452],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 10.0, "stroke": true, "weight": 3}
+            ).addTo(map_758c77f026d5a53c3a846922d1256709);
+        
+    
+        var popup_9c23a87b2573f8dde09f54fbcf793be9 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_43590e30350df65837062aec4b100d45 = $(`<div id="html_43590e30350df65837062aec4b100d45" style="width: 100.0%; height: 100.0%;">University of California, Los Angeles: 1</div>`)[0];
+            popup_9c23a87b2573f8dde09f54fbcf793be9.setContent(html_43590e30350df65837062aec4b100d45);
+        
+
+        circle_marker_c64f8ec17846db744a41794bdafaef74.bindPopup(popup_9c23a87b2573f8dde09f54fbcf793be9)
+        ;
+
+        
+    
+    
+            var circle_marker_51edee50dd91676e96a0607b5e41d728 = L.circleMarker(
+                [39.949, -75.193],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 10.0, "stroke": true, "weight": 3}
+            ).addTo(map_758c77f026d5a53c3a846922d1256709);
+        
+    
+        var popup_cefa704e3eadc8cbb5179d8108bc1738 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_642d03e6ba7b74d4ffe9a4684d428d36 = $(`<div id="html_642d03e6ba7b74d4ffe9a4684d428d36" style="width: 100.0%; height: 100.0%;">Children's Hospital of Philadelphia: 1</div>`)[0];
+            popup_cefa704e3eadc8cbb5179d8108bc1738.setContent(html_642d03e6ba7b74d4ffe9a4684d428d36);
+        
+
+        circle_marker_51edee50dd91676e96a0607b5e41d728.bindPopup(popup_cefa704e3eadc8cbb5179d8108bc1738)
+        ;
+
+        
+    
+    
+            var circle_marker_2ec54f9639c029f098cb74173b1c6446 = L.circleMarker(
+                [38.6488, -90.3108],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 10.0, "stroke": true, "weight": 3}
+            ).addTo(map_758c77f026d5a53c3a846922d1256709);
+        
+    
+        var popup_045cadf41869358b391d42f6f4d3d4fe = L.popup({"maxWidth": "100%"});
+
+        
+            var html_64be4029e143ad7cbe70a274ad47e23c = $(`<div id="html_64be4029e143ad7cbe70a274ad47e23c" style="width: 100.0%; height: 100.0%;">Washington University in St. Louis: 1</div>`)[0];
+            popup_045cadf41869358b391d42f6f4d3d4fe.setContent(html_64be4029e143ad7cbe70a274ad47e23c);
+        
+
+        circle_marker_2ec54f9639c029f098cb74173b1c6446.bindPopup(popup_045cadf41869358b391d42f6f4d3d4fe)
+        ;
+
+        
+    
+    
+            var circle_marker_d7800cf9715ff94c300a81e2ca1789a5 = L.circleMarker(
+                [44.225, -76.495],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 10.0, "stroke": true, "weight": 3}
+            ).addTo(map_758c77f026d5a53c3a846922d1256709);
+        
+    
+        var popup_8ab45763649486fda482b3d656d56abb = L.popup({"maxWidth": "100%"});
+
+        
+            var html_2eb39cee6e8fd116a07eee89affaf1ea = $(`<div id="html_2eb39cee6e8fd116a07eee89affaf1ea" style="width: 100.0%; height: 100.0%;">Queen's University: 1</div>`)[0];
+            popup_8ab45763649486fda482b3d656d56abb.setContent(html_2eb39cee6e8fd116a07eee89affaf1ea);
+        
+
+        circle_marker_d7800cf9715ff94c300a81e2ca1789a5.bindPopup(popup_8ab45763649486fda482b3d656d56abb)
+        ;
+
+        
+    
+    
+            var circle_marker_034966f9562a13a1564258abe66c4f00 = L.circleMarker(
+                [43.725, -79.375],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 10.0, "stroke": true, "weight": 3}
+            ).addTo(map_758c77f026d5a53c3a846922d1256709);
+        
+    
+        var popup_f0e561422b28f84cc0edab6ba49e8b80 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_b92c93697c14b6d6e1079243007b8b36 = $(`<div id="html_b92c93697c14b6d6e1079243007b8b36" style="width: 100.0%; height: 100.0%;">Sunnybrook Hospital: 1</div>`)[0];
+            popup_f0e561422b28f84cc0edab6ba49e8b80.setContent(html_b92c93697c14b6d6e1079243007b8b36);
+        
+
+        circle_marker_034966f9562a13a1564258abe66c4f00.bindPopup(popup_f0e561422b28f84cc0edab6ba49e8b80)
+        ;
+
+        
+    
+    
+            var circle_marker_379d65800f4797e9817cc7dc9eed1919 = L.circleMarker(
+                [49.104, -122.801],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.9, "radius": 10.0, "stroke": true, "weight": 3}
+            ).addTo(map_758c77f026d5a53c3a846922d1256709);
+        
+    
+        var popup_f7176cce6ca8b1461ddbabebc55c0ea9 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_14d390dbd56e05c45be768f66c59212b = $(`<div id="html_14d390dbd56e05c45be768f66c59212b" style="width: 100.0%; height: 100.0%;">Fraser Health Authority: 1</div>`)[0];
+            popup_f7176cce6ca8b1461ddbabebc55c0ea9.setContent(html_14d390dbd56e05c45be768f66c59212b);
+        
+
+        circle_marker_379d65800f4797e9817cc7dc9eed1919.bindPopup(popup_f7176cce6ca8b1461ddbabebc55c0ea9)
+        ;
+
+        
+    
+</script>
+</html>
